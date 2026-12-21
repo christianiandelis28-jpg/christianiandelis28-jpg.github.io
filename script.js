@@ -140,7 +140,7 @@ mainNav.querySelectorAll(".nav-link").forEach(link => {
   });
 });
 
-// Copy email
+// Copy emaild
 document.getElementById("copyEmail").addEventListener("click", async e => {
   const email = e.currentTarget.dataset.email;
   const status = document.getElementById("copyStatus");
