@@ -4,7 +4,7 @@ const projects = [
     description: "A school-focused platform for organizing courses and learning activities.",
     year: "2026",
     role: "Web Application",
-    image: "image7.jpg",
+    image: "image2.jpg",
     label: "LEARNING PLATFORM",
     overview: "A web-based learning management system designed around the needs of a school environment, with separate areas for administrators, teachers, and students.",
     problem: "Learning materials, class activities, and student information become difficult to organize when handled across separate tools.",
