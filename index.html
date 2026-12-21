@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Christian Ian H. Delis — web development, robotics, and automation.">
+  <title>Christian Ian H. Delis — Developer & Robotics</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light site-nav sticky-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand-name" href="#home">Christian Ian H. Delis<span class="brand-period">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="row align-items-end gy-5">
+          <div class="col-lg-8">
+            <p class="eyebrow mb-4">PORTFOLIO <span class="eyebrow-separator">/</span> CATBALOGAN CITY, PH</p>
+            <h1 class="hero-title">Christian Ian H. Delis<span class="accent-period">.</span></h1>
+            <p class="hero-role">Front-End &amp; Back-End Developer <span class="role-divider">·</span> Robotics &amp; Automation</p>
+            <p class="hero-summary">I build practical web applications and work with microcontrollers, sensors, and automation systems. My work brings together software development, electronics, and technology education.</p>
+            <div class="d-flex flex-wrap align-items-center gap-4 mt-4">
+              <a class="btn btn-primary-custom" href="#work">View Work <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="mailto:christianiandelis28@gmail.com">Email Me <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="hero-aside">
+              <div class="aside-line"></div>
+              <p class="meta-label">CURRENT FOCUS</p>
+              <p class="aside-copy">Web applications<br>Embedded systems<br>Robotics &amp; automation</p>
+              <p class="meta-label mt-4">BASED IN</p>
+              <p class="aside-copy mb-0">Catbalogan City, Philippines</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section-block" id="work">
+      <div class="container">
+        <div class="section-heading d-flex justify-content-between align-items-end flex-wrap gap-3">
+          <div>
+            <p class="eyebrow">01 / SELECTED WORK</p>
+            <h2 class="section-title">Projects &amp; experiments</h2>
+          </div>
+          <p class="section-note">A selection of development and technology work.</p>
+        </div>
+        <div class="row g-4 mt-2" id="projectGrid" aria-live="polite">
+          <!-- Project cards are generated from the project data in script.js. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About, Experience & Capabilities -->
+    <section class="section-block section-tint" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / ABOUT</p>
+          <h2 class="section-title">Experience &amp; capabilities</h2>
+        </div>
+        <div class="row g-5 mt-2">
+          <div class="col-lg-6">
+            <h3 class="column-title">Experience</h3>
+            <div class="experience-list">
+              <article class="experience-item">
+                <div class="d-flex justify-content-between flex-wrap gap-2">
+                  <h4>Creative Technology Teacher</h4>
+                  <span class="mono">2024 — PRESENT</span>
+                </div>
+                <p class="experience-place">Eastern Visayas Regional Science High School</p>
+                <p class="experience-description">Teach programming, digital technology, electronics, and robotics through lessons and practical activities.</p>
+              </article>
+              <article class="experience-item">
+                <div class="d-flex justify-content-between flex-wrap gap-2">
+                  <h4>Web &amp; Embedded Systems Developer</h4>
+                  <span class="mono">PROJECT-BASED</span>
+                </div>
+                <p class="experience-place">Independent Projects</p>
+                <p class="experience-description">Develop web-based tools and prototype microcontroller projects for learning and practical applications.</p>
+              </article>
+            </div>
+          </div>
+          <div class="col-lg-5 offset-lg-1">
+            <h3 class="column-title">Technical capabilities</h3>
+            <div class="skill-group">
+              <h4>Frontend</h4>
+              <p>HTML5, CSS3, JavaScript, Bootstrap 5, Responsive Web Design</p>
+            </div>
+            <div class="skill-group">
+              <h4>Backend &amp; Data</h4>
+              <p>PHP, MySQL, Database Design, CRUD Applications</p>
+            </div>
+            <div class="skill-group">
+              <h4>Embedded Systems</h4>
+              <p>Arduino, ESP32, ESP8266, Sensors, LCD, Relays, Basic IoT</p>
+            </div>
+            <div class="skill-group">
+              <h4>Tools &amp; Platforms</h4>
+              <p>Visual Studio Code, XAMPP, Git, EasyEDA</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-note mt-5">
+          <p class="eyebrow">A NOTE ABOUT MY WORK</p>
+          <p class="about-copy">I enjoy building things that can be tested, used, and improved. That includes a well-structured website, a classroom programming activity, or an electronics prototype that responds to real-world inputs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section-block contact-section" id="contact">
+      <div class="container">
+        <div class="row gy-4 align-items-end">
+          <div class="col-lg-8">
+            <p class="eyebrow">03 / CONTACT</p>
+            <h2 class="contact-title">Have a project or<br>an opportunity in mind?</h2>
+            <p class="contact-copy">I’m open to discussing web development, embedded systems, robotics, and related opportunities.</p>
+            <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+              <button class="email-copy-btn" id="copyEmail" type="button" data-email="christianiandelis28@gmail.com">
+                christianiandelis28@gmail.com <span aria-hidden="true">↗</span>
+              </button>
+              <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="contact-links">
+              <!-- Replace # with your actual profile URLs. -->
+              <a href="#" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+              <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+              <a href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume <span>↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex justify-content-between flex-wrap gap-2">
+      <span>© <span id="currentYear"></span> Christian Ian H. Delis</span>
+      <span>Designed and built with HTML, CSS &amp; JavaScript.</span>
+    </div>
+  </footer>
+
+  <!-- Project details modal. Content is populated from script.js. -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content project-modal">
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow mb-2" id="modalMeta">PROJECT DETAILS</p>
+            <h2 class="modal-title" id="projectModalTitle">Project title</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-intro" id="modalOverview"></p>
+          <div class="row g-4 mt-1">
+            <div class="col-md-6">
+              <h3 class="modal-subtitle">Problem</h3>
+              <p class="modal-text" id="modalProblem"></p>
+            </div>
+            <div class="col-md-6">
+              <h3 class="modal-subtitle">Approach</h3>
+              <p class="modal-text" id="modalSolution"></p>
+            </div>
+          </div>
+          <div class="mt-4">
+            <h3 class="modal-subtitle">Technology</h3>
+            <div class="tag-list" id="modalTech"></div>
+          </div>
+        </div>
+        <div class="modal-footer justify-content-start">
+          <a class="modal-project-link" id="modalDemo" href="#" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+          <a class="modal-project-link" id="modalGithub" href="#" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <button type="button" class="modal-close-link ms-auto" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
